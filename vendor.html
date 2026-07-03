@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vendor Dashboard | ShopEasy</title>
+
+<link rel="stylesheet" href="css/vendor.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<div class="top-header">
+
+<div class="logo">
+<h1>🛒 ShopEasy Vendor</h1>
+</div>
+
+<div class="menu">
+
+<a href="index.html">Home</a>
+
+<a href="products.html">Products</a>
+
+<a href="vendor.html">Vendor</a>
+
+<a href="profile.html">Profile</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section class="dashboard">
+
+<h1>Vendor Dashboard</h1>
+
+<div class="stats">
+
+<div class="card">
+<h2 id="totalProducts">0</h2>
+<p>Total Products</p>
+</div>
+
+<div class="card">
+<h2>₹0</h2>
+<p>Total Sales</p>
+</div>
+
+<div class="card">
+<h2>0</h2>
+<p>Orders</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ADD PRODUCT ================= -->
+
+<section class="vendor-form">
+
+<h2>Add New Product</h2>
+
+<form id="productForm">
+
+<input
+type="text"
+id="productName"
+placeholder="Product Name"
+required>
+
+<input
+type="text"
+id="brand"
+placeholder="Brand"
+required>
+
+<input
+type="text"
+id="category"
+placeholder="Category"
+required>
+
+<input
+type="text"
+id="price"
+placeholder="Price"
+required>
+
+<input
+type="text"
+id="image"
+placeholder="Image Path (Example: images/electronics/laptop1.jpg)"
+required>
+
+<button type="submit">
+
+Add Product
+
+</button>
+
+</form>
+
+</section>
+
+<!-- ================= PRODUCT LIST ================= -->
+
+<section class="vendor-products">
+
+<h2>My Products</h2>
+
+<div id="vendorProducts">
+
+<!-- Products appear here -->
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 ShopEasy | Multi Vendor Online Shopping Platform
+
+</p>
+
+</footer>
+
+<script src="js/vendor.js"></script>
+<script>
+if(localStorage.getItem("isLoggedIn") !== "true"){
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+
+</html>
